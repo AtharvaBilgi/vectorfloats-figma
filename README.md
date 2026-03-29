@@ -10,6 +10,10 @@ FLOAT is an interactive phone-frame prototype for tracking fatigue, circadian rh
 
 We wanted a fatigue and sleep companion that felt purposeful rather than clinical—like a quiet mission dashboard. The space-adjacent framing (mission time, streaks, EVA-style scheduling) nods to environments where circadian disruption is extreme, while the visuals stay grounded in everyday wellness: sleep score, phase shift, and predictable peaks.
 
+## Design System Starter
+
+The design system starter link is pasted above it provides an overview of the considerations that went into designing the framework for the prototype that is mentioned below, it includes why certain fonts and colors were chosen to design the app pages.
+
 ## What it does
 
 - **Home** — A **Fatigue Index** arc, peak-fatigue alert, **Sleep Score** and **Circadian** summary, and an **Upcoming** timeline (e.g. EVA prep, light therapy, rest windows).
