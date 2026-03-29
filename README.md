@@ -37,6 +37,15 @@ Navigation uses React Router (`/`, `/fatigue`, `/schedule`, `/sleep`, `/wind-dow
 - **One codebase, two moods** — The wind-down flow uses a warmer, amber-forward theme while the rest of the app stays in a cooler night-sky palette; we kept tokens explicit so the two modes stay visually distinct without duplicating the whole shell.
 - **Performance vs. polish** — Smooth breathing and chart curves needed careful easing and frame timing so animations stay calm, not busy.
 
+## Screen Descriptions 
+
+- **Screen 1 — Mission Status**: Frames the arc gauge as a capacity signal, not a score — how much cognitive reserve remains before the next mandatory rest.
+- **Screen 2 — Fatigue Timeline**: Positions the wave chart as a trajectory, not a snapshot — burnout accumulates quietly, and reading the slope is the first defense.
+- **Screen 3 — Task Re-Prioritizer**: Describes workload shaping as biological scheduling — anchoring complex procedures to peak windows, sliding maintenance into fatigue valleys.
+- **Screen 4 — Sleep & Light Plan**: Uses the "16 sunrises a day" framing to explain why circadian anchoring matters, and treats light exposure as a pharmacological intervention.
+- **Screen 5 — Wind-Down Mode**: Reframes stopping as protocol — as deliberate as any EVA checklist, with breathing as an autonomic reset tool.
+**Screen Description :** (https://www.figma.com/make/1gpM1CU96NmgpJfrRxg5Uq/Float---Individual-Screen-Descriptions?fullscreen=1&t=HOI5iT4DG9mSYqK1-1).
+
 ## Accomplishments that we're proud of
 
 - A cohesive **end-to-end flow** from dashboard → fatigue detail → schedule → sleep/light → wind-down, all navigable in the browser.
