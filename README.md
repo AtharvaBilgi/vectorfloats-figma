@@ -3,7 +3,8 @@
 FLOAT is an interactive phone-frame prototype for tracking fatigue, circadian rhythm, and sleep—wrapped in a calm, mission-inspired interface. The UI was designed in Figma; this repo is the exported web app.
 
 **Design:** [FLOAT prototype](https://patio-login-72947318.figma.site).
-**Design System Starter:** [DSS] (https://www.figma.com/design/jalQ92hmVffIw9Z6SsZV4I/Design-System-Starter?node-id=1-5&t=qvaLJo80vtYDcYL3-1).
+
+**Design System Starter:** [DSS] (https://www.figma.com/design/jalQ92hmVffIw9Z6SsZV4I/Design-System-Starter?node-id=0-1&t=qvaLJo80vtYDcYL3-1).
 
 ## Inspiration
 
